@@ -1,0 +1,14 @@
+import matplotlib.pyplot as plt
+import numpy as np
+
+n = 100
+x = np.random.randn(n)
+y = np.random.randn(n)
+colors = np.random.rand(n)
+sizes = np.random.rand(n) * 300
+plt.scatter(x, y, c=colors, s=sizes, alpha=0.3, cmap='red')
+plt.xlabel('x')
+plt.ylabel('y')
+plt.title('Random Multidimensional Scatter Plot')
+plt.tight_layout()
+plt.show()
